@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 3D body models: Knead It</title>
+  <meta name="description" content="The anatomical body models used in the Knead It app, free to use and share under CC BY-SA 4.0.">
+  <meta name="theme-color" content="#DEE9DF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#26322B" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../made/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../made/apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><img src="../made/icon.svg" alt="">Knead It</a>
+    <nav aria-label="Pages"><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="./" aria-current="page">3D models</a></nav>
+  </header>
+  <main>
+    <h1>The body models, free to share</h1>
+    <p class="lede">The guide in Knead It is built on open anatomy that others gave freely. These are our versions, passed on in the same spirit.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">The licence</h2>
+      <p>Everything in the list below is shared under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a> (CC BY-SA 4.0). You may use, change, share and sell the models, if you credit the people named here, say what you changed, and share your own version under the same licence.</p>
+      <p>App stores add copy protection to the apps they deliver. The files here are the same models with no protection of any kind. They come without any warranty.</p>
+    </div>
+
+    <h2>Who made them</h2>
+    <ul>
+      <li><a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>, the libre 3D atlas of anatomy. CC BY-SA 4.0.</li>
+      <li><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, The Database Center for Life Science. CC BY-SA 2.1 Japan when Z-Anatomy was built on it. Its credit today: “BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”.</li>
+      <li><a href="https://static.makehumancommunity.org/">MakeHuman and MPFB</a>: the outer skin and its shape. CC0, in the public domain.</li>
+      <li><a href="https://www.blender.org/download/demo-files/">Blender Studio Human Base Meshes</a>: the sculpted heads that both faces are shaped to. CC0, in the public domain.</li>
+    </ul>
+
+    <h2>What we changed</h2>
+    <ul>
+      <li>We chose a part of the atlas: the skeleton, muscles, tendons and bursae, some vessels and nerves, the eyes and the heart.</li>
+      <li>We simplified the meshes, turned curves into tubes, and joined the structures by body system. Each point keeps the number of the structure it belongs to.</li>
+      <li>We added a skeleton for movement, with weights for the skin.</li>
+      <li>We gave the bodies an outer skin, clothes and hair, and shaped a female version from the first body.</li>
+      <li>Both people are fictional. Their faces, hair, build and clothes follow pictures made for this app with an image generator, and the colours of the faces were painted after them.</li>
+    </ul>
+    <p>They are simplified to run on a phone. Please don’t rely on them for study or for care.</p>
+
+    <h2>Files</h2>
+    <p>The <strong>open</strong> files load in Blender and most other 3D programs. The others are exactly what the app uses: smaller, packed with <code>EXT_meshopt_compression</code>, which three.js can read.</p>
+    <!-- files: written by store/public.cjs -->
+    <table>
+      <thead><tr><th>File</th><th>What it is</th><th>Size</th></tr></thead>
+      <tbody>
+        <tr><td><a href="files/body_female_open.glb">body_female_open.glb</a></td><td>Open copy for Blender and other programs, woman</td><td>25.5 MB</td></tr>
+        <tr><td><a href="files/body_v2_open.glb">body_v2_open.glb</a></td><td>Open copy for Blender and other programs, man</td><td>23.9 MB</td></tr>
+        <tr><td><a href="files/body_female_phone.glb">body_female_phone.glb</a></td><td>Lighter model from the app, woman</td><td>4.9 MB</td></tr>
+        <tr><td><a href="files/body_v2_phone.glb">body_v2_phone.glb</a></td><td>Lighter model from the app, man</td><td>4.8 MB</td></tr>
+        <tr><td><a href="files/body_female.glb">body_female.glb</a></td><td>Full model from the app, woman</td><td>8.6 MB</td></tr>
+        <tr><td><a href="files/body_v2.glb">body_v2.glb</a></td><td>Full model from the app, man</td><td>7.9 MB</td></tr>
+        <tr><td><a href="files/body_female_phone_skin.ktx2">body_female_phone_skin.ktx2</a></td><td>Smaller skin colours, woman</td><td>139 KB</td></tr>
+        <tr><td><a href="files/body_v2_phone_skin.ktx2">body_v2_phone_skin.ktx2</a></td><td>Smaller skin colours, man</td><td>148 KB</td></tr>
+        <tr><td><a href="files/body_female_skin.ktx2">body_female_skin.ktx2</a></td><td>Skin colours, woman</td><td>424 KB</td></tr>
+        <tr><td><a href="files/body_v2_skin.ktx2">body_v2_skin.ktx2</a></td><td>Skin colours, man</td><td>495 KB</td></tr>
+        <tr><td><a href="files/body_female_skin_n.ktx2">body_female_skin_n.ktx2</a></td><td>Skin relief, woman</td><td>266 KB</td></tr>
+        <tr><td><a href="files/body_v2_skin_n.ktx2">body_v2_skin_n.ktx2</a></td><td>Skin relief, man</td><td>293 KB</td></tr>
+        <tr><td><a href="files/body_female_phone_face.ktx2">body_female_phone_face.ktx2</a></td><td>Smaller face colours, woman</td><td>119 KB</td></tr>
+        <tr><td><a href="files/body_v2_phone_face.ktx2">body_v2_phone_face.ktx2</a></td><td>Smaller face colours, man</td><td>140 KB</td></tr>
+        <tr><td><a href="files/body_female_face.ktx2">body_female_face.ktx2</a></td><td>Face colours, woman</td><td>352 KB</td></tr>
+        <tr><td><a href="files/body_v2_face.ktx2">body_v2_face.ktx2</a></td><td>Face colours, man</td><td>425 KB</td></tr>
+        <tr><td><a href="files/body_female_face_n.ktx2">body_female_face_n.ktx2</a></td><td>Face relief, woman</td><td>613 KB</td></tr>
+        <tr><td><a href="files/body_v2_face_n.ktx2">body_v2_face_n.ktx2</a></td><td>Face relief, man</td><td>618 KB</td></tr>
+        <tr><td><a href="files/hair_strands_phone.ktx2">hair_strands_phone.ktx2</a></td><td>Smaller strands of hair, both</td><td>295 KB</td></tr>
+        <tr><td><a href="files/hair_strands.ktx2">hair_strands.ktx2</a></td><td>Strands of hair, both</td><td>831 KB</td></tr>
+        <tr><td><a href="files/structures_female.json">structures_female.json</a></td><td>Names of the structures, woman</td><td>209 KB</td></tr>
+        <tr><td><a href="files/structures_v2.json">structures_v2.json</a></td><td>Names of the structures, man</td><td>208 KB</td></tr>
+        <tr><td><a href="files/rig_female.json">rig_female.json</a></td><td>Skeleton for movement, woman</td><td>11 KB</td></tr>
+        <tr><td><a href="files/rig_v2.json">rig_v2.json</a></td><td>Skeleton for movement, man</td><td>11 KB</td></tr>
+        <tr><td><a href="files/paths_female.json">paths_female.json</a></td><td>Places and paths on the surface, woman</td><td>2.2 MB</td></tr>
+        <tr><td><a href="files/paths_v2.json">paths_v2.json</a></td><td>Places and paths on the surface, man</td><td>2.2 MB</td></tr>
+      </tbody>
+    </table>
+    <!-- /files -->
+    <p class="small" style="margin-top:14px">To check a download, compare it with <a href="files/SHA256SUMS.txt">SHA256SUMS.txt</a>. The app’s own code, words, sound and places are not part of this licence.</p>
+    <p class="small">Did you make some of this, and would you like the credit changed? Please <a href="../support/#contact">tell us</a>.</p>
+  </main>
+  <footer>
+    <p>Knead It is an independent app. It is not connected with any maker of massage guns.</p>
+    <a href="../">About the app</a><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a>
+  </footer>
+</body>
+</html>

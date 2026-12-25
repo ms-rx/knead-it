@@ -30,8 +30,8 @@ a { color: var(--accent); text-underline-offset: .18em; }
 .card { margin: 28px 0; padding: 22px 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); }
 .card > :last-child, details > :last-child { margin-bottom: 0; }
 .button { display: inline-block; padding: 13px 24px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
-/* the email line shows itself once its placeholder is replaced (support/index.html) */
-a[href='mailto:CONTACT EMAIL'] { display: none; }
+/* these lines show themselves once their placeholders are replaced (support/index.html, privacy/index.html) */
+a[href='mailto:CONTACT EMAIL'], [data-name='STORE ACCOUNT NAME'] { display: none; }
 .email { display: block; margin-top: 14px; }
 details { border-bottom: 1px solid var(--line); }
 details > :not(summary) { max-width: 62ch; }
